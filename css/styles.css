@@ -1,0 +1,68 @@
+<<<<<<< HEAD
+/* SeniorSetu. Four colours only: #4A4A4A ink, #CBCBCB gray, #FFFFE3 page, #6D8196 slate.
+   Both grays are neutral, so the page keeps one gray temperature.
+   Slate is used for large fills and focus rings, never for small text (contrast 3.9:1). */
+:root{--bg:#FFFFE3;--ink:#4A4A4A;--gray:#CBCBCB;--slate:#6D8196;color-scheme:light;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);min-height:100svh;line-height:1.45;overflow-wrap:anywhere;
+ font-family:'Atkinson Hyperlegible','Noto Sans Devanagari','Noto Sans Kannada',system-ui,sans-serif}
+:focus-visible{outline:4px solid var(--slate);outline-offset:3px}
+
+/* Five font sizes, no more. Weights stay at 400 or 700. */
+.t-s{font-size:.9rem}.t-m{font-size:1.1rem}.t-l{font-size:1.5rem;line-height:1.25}
+.t-xl{font-size:2.25rem;line-height:1.15}.t-xxl{font-size:clamp(3.75rem,17vw,5.5rem);line-height:1}
+.b{font-weight:700}
+
+.wrap{max-width:40rem;margin:0 auto;padding:1.25rem 1.25rem 3rem}
+.screen{animation:in .18s ease-out}
+@keyframes in{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.screen{animation:none}}
+
+.btn{display:flex;align-items:center;justify-content:center;gap:.6rem;font-weight:700;font-size:1.1rem;white-space:nowrap;
+ border-radius:6px;min-height:3.4rem;padding:.4rem 1.1rem;background:var(--ink);color:var(--bg);width:100%}
+.btn.big{font-size:1.5rem;min-height:4.4rem}.btn.s{background:var(--slate)}
+.btn.o{background:transparent;color:var(--ink);border:3px solid var(--ink)}
+.btn.auto{width:auto}
+.btn:active{opacity:.85}.btn:disabled{opacity:.5}
+
+.fld{display:block;font-weight:700}
+.fld input,.fld select{display:block;width:100%;margin-top:.3rem;background:var(--bg);color:var(--ink);border:2px solid var(--ink);
+ border-radius:6px;padding:.6rem .8rem;font:inherit;font-weight:400;min-height:3rem}
+.pad{background:var(--gray);border-radius:6px;padding:1.1rem}
+.row,.prow{display:flex;align-items:center;gap:1.1rem;width:100%;text-align:left;padding:1.1rem 1rem;background:var(--gray);border-radius:6px;margin-bottom:.7rem}
+.prow{display:block}.prow[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.rn{width:2.2rem}
+
+/* Selected items: the highlight sticks out past the text, so text stays on the same left edge. */
+.pill{padding:.2rem .65rem;margin-inline:-.65rem;border-radius:6px;font-weight:400}
+.pill[aria-pressed=true],.pill[aria-current=true]{background:var(--ink);color:var(--bg);font-weight:700}
+.tabs{display:flex;flex-wrap:wrap;gap:.4rem 1.7rem;padding-left:.65rem;margin-bottom:1.5rem}
+
+.chip{display:inline-block;white-space:nowrap;font-size:.9rem;font-weight:700;border:2px solid var(--ink);border-radius:6px;padding:0 .5rem}
+.chip.g{background:var(--gray)}.chip.f{background:var(--ink);color:var(--bg)}.chip.d{border-style:dashed}
+
+/* Codes: slashed zeros, wide spacing. */
+.code{font-family:ui-monospace,'SFMono-Regular',Menlo,Consolas,'DejaVu Sans Mono',monospace;font-variant-numeric:slashed-zero;font-feature-settings:'zero' 1;letter-spacing:.1em}
+/* Quotes: the opening mark hangs outside, so every line shares one edge. */
+.quote{padding-left:.55em;text-indent:-.55em}
+
+=======
+/* SeniorSetu palette: #4A4A4A ink, #CBCBCB gray, #FFFFE3 background, #6D8196 slate */
+:root{--bg:#FFFFE3;--ink:#4A4A4A;--gray:#CBCBCB;--slate:#6D8196;color-scheme:light;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font-family:'Atkinson Hyperlegible','Noto Sans Devanagari','Noto Sans Kannada',system-ui,sans-serif;min-height:100vh;line-height:1.4}
+:focus-visible{outline:4px solid var(--slate);outline-offset:3px}
+.btn{display:flex;align-items:center;justify-content:center;gap:.6rem;font-weight:700;border-radius:6px;min-height:3.4rem;padding:.4rem 1.2rem;background:var(--ink);color:var(--bg);width:100%}
+.btn.s{background:var(--slate)}.btn.o{background:transparent;color:var(--ink);border:3px solid var(--ink)}
+.btn:active{opacity:.85}.btn:disabled{opacity:.5}
+.fld{display:block;font-weight:700}
+.fld input,.fld select{display:block;width:100%;margin-top:.3rem;background:#fff9;color:var(--ink);border:2px solid var(--ink);border-radius:6px;padding:.6rem .8rem;font:inherit;font-weight:400;min-height:3rem}
+.fld input:focus,.fld select:focus{border-color:var(--slate);outline:none;box-shadow:0 0 0 3px var(--slate)}
+.pad{background:var(--gray);border-radius:6px;padding:1.1rem}
+.tab{padding:.6rem 0;font-weight:700;white-space:nowrap;border-bottom:4px solid transparent}
+.tab[aria-current=true]{border-color:var(--ink)}
+.tab[aria-current=false]{color:var(--slate)}
+>>>>>>> 3f7c35ce380d8430865ca5aba983ffdb2070f0d4
+details>summary{list-style:none;cursor:pointer}details>summary::-webkit-details-marker{display:none}
